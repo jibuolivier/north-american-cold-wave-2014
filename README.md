@@ -124,7 +124,65 @@ The ten scripts are organised into four stages.
 Figures are saved in PNG and PDF formats.
 
 ## 6. Software Requirements
+## Scientific Results and Figures
 
+This section presents the six scientific figures generated from ERA5 reanalysis data for the January 2014 North American cold wave (3–9 January 2014).
+
+The figures examine lower- and upper-tropospheric circulation, stratospheric polar vortex structure, and selected troposphere–stratosphere diagnostics. Each figure is available in PNG format for online viewing and PDF format for high-resolution inspection and printing.
+
+### Figure 01 — ERA5 850 hPa Synoptic Analysis
+
+[![Figure 01: ERA5 850 hPa Synoptic Analysis](figures/850hPa/Figure_01_ERA5_850hPa.png)](figures/850hPa/Figure_01_ERA5_850hPa.pdf)
+
+*Lower-tropospheric temperature, geopotential height and horizontal wind patterns over North America.*
+
+[View Figure 01 in PDF format](figures/850hPa/Figure_01_ERA5_850hPa.pdf)
+
+### Figure 02 — ERA5 200 hPa Synoptic Analysis
+
+[![Figure 02: ERA5 200 hPa Synoptic Analysis](figures/200hPa/Figure_02_ERA5_200hPa.png)](figures/200hPa/Figure_02_ERA5_200hPa.pdf)
+
+*Upper-tropospheric wind speed, geopotential height and horizontal wind patterns.*
+
+[View Figure 02 in PDF format](figures/200hPa/Figure_02_ERA5_200hPa.pdf)
+
+### Figure 03 — ERA5 10 hPa Stratospheric Polar Vortex
+
+[![Figure 03: ERA5 10 hPa Stratospheric Polar Vortex](figures/10hPa/Figure_03_ERA5_10hPa_PolarVortex.png)](figures/10hPa/Figure_03_ERA5_10hPa_PolarVortex.pdf)
+
+*Stratospheric polar vortex structure and circulation evolution.*
+
+[View Figure 03 in PDF format](figures/10hPa/Figure_03_ERA5_10hPa_PolarVortex.pdf)
+
+### Figure 04 — ERA5 10 hPa Vortex Diagnostics
+
+[![Figure 04: ERA5 10 hPa Vortex Diagnostics](figures/diagnostics/Figure_04_ERA5_10hPa_Vortex_Diagnostics.png)](figures/diagnostics/Figure_04_ERA5_10hPa_Vortex_Diagnostics.pdf)
+
+*Latitude–time evolution of zonal-mean zonal wind and area-weighted polar-cap temperature.*
+
+[View Figure 04 in PDF format](figures/diagnostics/Figure_04_ERA5_10hPa_Vortex_Diagnostics.pdf)
+
+### Figure 05 — ERA5 10 hPa Zonal-Mean Zonal Wind at 60°N
+
+[![Figure 05: ERA5 10 hPa Zonal Wind at 60N](figures/diagnostics/Figure_05_ERA5_10hPa_60N_ZonalWind.png)](figures/diagnostics/Figure_05_ERA5_10hPa_60N_ZonalWind.pdf)
+
+*Temporal evolution of the stratospheric zonal-mean zonal wind at 60°N.*
+
+[View Figure 05 in PDF format](figures/diagnostics/Figure_05_ERA5_10hPa_60N_ZonalWind.pdf)
+
+### Figure 06 — ERA5 Troposphere–Stratosphere Comparison
+
+[![Figure 06: Troposphere–Stratosphere Comparison](figures/diagnostics/Figure_06_Troposphere_Stratosphere_Comparison.png)](figures/diagnostics/Figure_06_Troposphere_Stratosphere_Comparison.pdf)
+
+*Comparison of selected 850 hPa, 200 hPa and 10 hPa diagnostic time series.*
+
+[View Figure 06 in PDF format](figures/diagnostics/Figure_06_Troposphere_Stratosphere_Comparison.pdf)
+
+### Interpretation and scientific scope
+
+Together, these figures provide a multi-level assessment of atmospheric circulation during the selected cold-wave period. They support examination of lower-tropospheric cold-air conditions, upper-tropospheric circulation and stratospheric variability.
+
+The diagnostic figures describe the analysed atmospheric fields and their temporal evolution. They should not, on their own, be interpreted as proof that stratospheric processes directly caused the North American cold wave.
 The project uses Python and the following scientific packages:
 
 - cdsapi
