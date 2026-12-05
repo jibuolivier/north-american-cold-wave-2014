@@ -1,124 +1,38 @@
-# ERA5 Figures
+# Figures — January 2014 North American Cold Wave
 
-This directory contains the meteorological maps and diagnostic figures generated from ERA5 reanalysis data for the January 2014 North American cold wave.
+This directory contains the maps and diagnostic figures used in the report. Figures 01–06 are produced from **ERA5** reanalysis (3–9 January 2014, 6-hourly). Figure 07 uses **NCEP/NCAR Reanalysis 1** (15 December 2013 – 20 January 2014, daily) compared with the 1991–2020 climatology.
 
-# Scientific Figures — January 2014 North American Cold Wave
+See the main [README](../README.md) for methods, data sources and how to reproduce the figures.
 
-This directory contains six scientific figures generated from ERA5 reanalysis data for the period 3–9 January 2014.
+## Report figure numbers
 
-All figures are provided in PNG format for convenient viewing and PDF format for high-quality printing and scientific publication.
+| Report | File | Script |
+|---|---|---|
+| Figure 1 | `850hPa/Figure_01_ERA5_850hPa.png` / `.pdf` | `05_plot_era5_850.py` |
+| Figure 2 | `200hPa/Figure_02_ERA5_200hPa.png` / `.pdf` | `06_plot_era5_200hpa.py` |
+| Figure 3 | `10hPa/Figure_03_ERA5_10hPa_PolarVortex.png` / `.pdf` | `07_plot_era5_10hpa.py` |
+| Figure 4 | `diagnostics/Figure_06_Troposphere_Stratosphere_Comparison.png` / `.pdf` | `10_compare_troposphere_stratosphere.py` |
+| Figure 5 | `diagnostics/Figure_04_ERA5_10hPa_Vortex_Diagnostics.png` / `.pdf` | `08_analyze_era5_10hpa.py` |
+| Figure 6 | `diagnostics/Figure_07_NCEP_Climatology_Anomalies.png` | `13_plot_ncep_climatology.py` |
+| Supplementary | `diagnostics/Figure_05_ERA5_10hPa_60N_ZonalWind.png` / `.pdf` | `09_plot_era5_60N_wind.py` |
 
-## 1. Lower-Tropospheric Analysis
+## Contents
 
-### Figure 01 — ERA5 850 hPa Synoptic Analysis
+### 850hPa/ — lower troposphere
+**Figure_01_ERA5_850hPa** — air temperature (°C, shading), geopotential height (dam, contours) and horizontal wind (arrows) at 3 Jan 00 UTC, 5 Jan 12 UTC, 7 Jan 12 UTC and 9 Jan 12 UTC. Shows the lobe of the tropospheric polar vortex moving south to Hudson Bay.
 
-**Files:**
-- `850hPa/Figure_01_ERA5_850hPa.png`
-- `850hPa/Figure_01_ERA5_850hPa.pdf`
+### 200hPa/ — upper troposphere
+**Figure_02_ERA5_200hPa** — wind speed (m s⁻¹, shading), geopotential height (dam) and wind at the same four times. Shows the western ridge, the deep eastern trough and the jet stream.
 
-**Variables:**
-- Air temperature (°C)
-- Geopotential height (dam)
-- Horizontal wind components (m/s)
+### 10hPa/ — upper stratosphere
+**Figure_03_ERA5_10hPa_PolarVortex** — Northern Hemisphere wind speed, geopotential height and wind at the same four times. Shows the stretched, but intact, stratospheric polar vortex.
 
-**Analysis times:**
-- 3 January 2014, 00 UTC
-- 5 January 2014, 12 UTC
-- 7 January 2014, 12 UTC
-- 9 January 2014, 12 UTC
+### diagnostics/
+- **Figure_04_ERA5_10hPa_Vortex_Diagnostics** — (a) latitude–time zonal-mean zonal wind at 10 hPa; (b) area-weighted polar-cap temperature (60–90°N).
+- **Figure_05_ERA5_10hPa_60N_ZonalWind** — 10 hPa zonal-mean zonal wind at 60°N with the zero-wind (reversal) line.
+- **Figure_06_Troposphere_Stratosphere_Comparison** — (a) 850 hPa regional temperature (35–55°N, 110–70°W); (b) 200 hPa regional wind speed (25–60°N, 130–50°W); (c) 10 hPa zonal-mean zonal wind at 60°N; (d) 10 hPa polar-cap temperature.
+- **Figure_07_NCEP_Climatology_Anomalies** — 2013/14 daily values compared with the 1991–2020 daily climatology (dashed line, ±1σ shading): (a) 10 hPa zonal-mean zonal wind at 60°N; (b) 10 hPa polar-cap temperature; (c) 850 hPa regional temperature. Blue shading marks 3–9 January.
 
-**Scientific purpose:** Examines the evolution of lower-tropospheric temperature and circulation patterns over North America during the cold-wave period.
+## Formats
 
-## 2. Upper-Tropospheric Analysis
-
-### Figure 02 — ERA5 200 hPa Synoptic Analysis
-
-**Files:**
-- `200hPa/Figure_02_ERA5_200hPa.png`
-- `200hPa/Figure_02_ERA5_200hPa.pdf`
-
-**Variables:**
-- Wind speed (m/s)
-- Geopotential height (dam)
-- Horizontal wind components (m/s)
-
-**Analysis times:**
-- 3 January 2014, 00 UTC
-- 5 January 2014, 12 UTC
-- 7 January 2014, 12 UTC
-- 9 January 2014, 12 UTC
-
-**Scientific purpose:** Examines upper-tropospheric circulation, jet-stream structure and geopotential height evolution.
-
-## 3. Stratospheric Analysis
-
-### Figure 03 — ERA5 10 hPa Stratospheric Polar Vortex
-
-**Files:**
-- `10hPa/Figure_03_ERA5_10hPa_PolarVortex.png`
-- `10hPa/Figure_03_ERA5_10hPa_PolarVortex.pdf`
-
-**Variables:**
-- Wind speed (m/s)
-- Geopotential height (dam)
-- Horizontal wind components (m/s)
-
-**Analysis times:**
-- 3 January 2014, 00 UTC
-- 5 January 2014, 12 UTC
-- 7 January 2014, 12 UTC
-- 9 January 2014, 12 UTC
-
-**Scientific purpose:** Examines the structure and evolution of the Northern Hemisphere stratospheric polar vortex.
-
-## 4. Stratospheric Diagnostics
-
-### Figure 04 — ERA5 10 hPa Vortex Diagnostics
-
-**Files:**
-- `diagnostics/Figure_04_ERA5_10hPa_Vortex_Diagnostics.png`
-- `diagnostics/Figure_04_ERA5_10hPa_Vortex_Diagnostics.pdf`
-
-**Diagnostics:**
-- Latitude–time distribution of zonal-mean zonal wind.
-- Area-weighted polar-cap mean temperature (60–90°N).
-
-**Scientific purpose:** Evaluates the temporal and latitudinal evolution of stratospheric circulation and polar-cap temperature.
-
-### Figure 05 — ERA5 10 hPa Zonal-Mean Zonal Wind at 60°N
-
-**Files:**
-- `diagnostics/Figure_05_ERA5_10hPa_60N_ZonalWind.png`
-- `diagnostics/Figure_05_ERA5_10hPa_60N_ZonalWind.pdf`
-
-**Diagnostic:**
-- Zonal-mean zonal wind at 60°N (m/s).
-
-**Scientific purpose:** Examines changes in the strength and direction of the stratospheric zonal-mean circulation at 60°N, including comparison with the zero-wind reference.
-
-## 5. Troposphere–Stratosphere Comparison
-
-### Figure 06 — ERA5 Tropospheric–Stratospheric Diagnostics
-
-**Files:**
-- `diagnostics/Figure_06_Troposphere_Stratosphere_Comparison.png`
-- `diagnostics/Figure_06_Troposphere_Stratosphere_Comparison.pdf`
-
-**Diagnostics:**
-- 850 hPa regional mean temperature.
-- 200 hPa regional mean wind speed.
-- 10 hPa zonal-mean zonal wind at 60°N.
-- 10 hPa area-weighted polar-cap mean temperature.
-
-**Scientific purpose:** Compares the temporal evolution of selected tropospheric and stratospheric diagnostics during the North American cold-wave period.
-
-## 6. General Information
-
-- **Data source:** ERA5 reanalysis, Copernicus Climate Change Service (C3S).
-- **Analysis period:** 3–9 January 2014.
-- **Temporal resolution:** Six-hourly.
-- **Number of time steps:** 28.
-- **Map products:** 850 hPa, 200 hPa and 10 hPa.
-- **Geographical coverage:** North American regional domain for tropospheric analysis and Northern Hemisphere coverage for stratospheric analysis.
-
-Refer to the main project README for data retrieval, software requirements, methodology and instructions for reproducing the figures.
+ERA5 figures are provided as PNG (for viewing on GitHub) and PDF (for printing). Figure 07 is provided as PNG at 300 dpi.
